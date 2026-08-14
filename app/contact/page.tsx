@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import PageHero from "../components/PageHero";
+import PageHero from "@/app/components/PageHero";
 import ContactContent from "./ContactContent";
 
 export const metadata: Metadata = {
@@ -14,7 +14,7 @@ export default function ContactPage() {
       <PageHero
         eyebrow="CONTACT US"
         title={["GET IN", "TOUCH"]}
-        highlight="TOUCH"
+        titleBlue
         description="Tell us about your project — our team will help you find the right solution."
         image="/about-lobby.jpg"
         breadcrumb="CONTACT"

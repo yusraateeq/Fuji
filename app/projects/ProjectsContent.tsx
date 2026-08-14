@@ -15,7 +15,7 @@ function ProjectCard({ project, tall }: { project: Project; tall: boolean }) {
       <div className={`relative overflow-hidden bg-[#0f172a] ${tall ? "aspect-[3/4]" : "aspect-[16/11]"}`}>
         <Image
           src={project.img}
-          alt={project.title}
+          alt={`Fuji Fenix ${project.title.toLowerCase()} project`}
           fill
           className="object-cover opacity-80 transition-transform duration-700 group-hover:scale-105"
           sizes="(max-width: 768px) 100vw, 50vw"
@@ -71,7 +71,6 @@ export default function ProjectsContent() {
     <>
       <section ref={ref} className="bg-white">
         <div className="px-8 md:px-16 lg:px-24 py-24 md:py-32">
-          {/* Asymmetric grid */}
           <div className="proj-grid grid grid-cols-1 md:grid-cols-12 gap-4">
             <div className="proj-item md:col-span-7">
               <ProjectCard project={PROJECTS[0]} tall />
@@ -113,13 +112,13 @@ export default function ProjectsContent() {
             </div>
           </div>
           <div className="mt-16 pt-12 border-t border-white/10 grid grid-cols-1 md:grid-cols-3 gap-10">
-            {STATS.map((s) => (
-              <div key={s.label}>
+            {STATS.map((stat) => (
+              <div key={stat.label}>
                 <div className="display text-white" style={{ fontSize: "clamp(32px, 4vw, 56px)" }}>
-                  {s.end.toLocaleString()}
-                  <span className="text-[#2563EB]">{s.suffix}</span>
+                  {stat.end.toLocaleString()}
+                  <span className="text-[#2563EB]">{stat.suffix}</span>
                 </div>
-                <div className="eyebrow text-slate-400 mt-2">{s.label}</div>
+                <div className="eyebrow text-slate-400 mt-2">{stat.label}</div>
               </div>
             ))}
           </div>

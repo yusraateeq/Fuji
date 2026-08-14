@@ -8,46 +8,18 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 
 gsap.registerPlugin(ScrollTrigger);
 
-const PROJECTS = [
-  {
-    title: "HIGH-RISE TOWER",
-    location: "COMMERCIAL & RESIDENTIAL",
-    type: "PASSENGER ELEVATORS",
-    floors: "28 FLOORS",
-    img: "/building-exterior.jpg",
-    size: "large",
-  },
-  {
-    title: "RETAIL COMPLEX",
-    location: "COMMERCIAL RETAIL",
-    type: "ESCALATORS & WALKWAYS",
-    floors: "6 FLOORS",
-    img: "/escalator.jpg",
-    size: "small",
-  },
-  {
-    title: "EXECUTIVE TOWER",
-    location: "COMMERCIAL OFFICE",
-    type: "PANORAMIC GLASS LIFTS",
-    floors: "18 FLOORS",
-    img: "/panoramic.jpg",
-    size: "small",
-  },
-  {
-    title: "LUXURY RESIDENCE",
-    location: "PRIVATE VILLA",
-    type: "HOME ELEVATORS",
-    floors: "4 FLOORS",
-    img: "/home-elevator.jpg",
-    size: "large",
-  },
-];
-
 function ProjectItem({
   project,
   tall,
 }: {
-  project: (typeof PROJECTS)[number];
+  project: {
+    title: string;
+    location: string;
+    type: string;
+    floors: string;
+    img: string;
+    size: string;
+  };
   tall: boolean;
 }) {
   return (
@@ -98,6 +70,13 @@ function ProjectItem({
 
 export default function ProjectsShowcase() {
   const ref = useRef<HTMLElement>(null);
+
+  const PROJECTS = [
+    { title: "Shanghai Tower", location: "Shanghai, China", type: "Commercial", floors: "128", img: "/building-exterior.jpg", size: "large" },
+    { title: "Dubai Marina Tower", location: "Dubai, UAE", type: "Residential", floors: "85", img: "/escalator.jpg", size: "small" },
+    { title: "Cairo Medical Center", location: "Cairo, Egypt", type: "Healthcare", floors: "35", img: "/panoramic.jpg", size: "small" },
+    { title: "Moscow Business Park", location: "Moscow, Russia", type: "Commercial", floors: "42", img: "/home-elevator.jpg", size: "large" },
+  ];
 
   useEffect(() => {
     const ctx = gsap.context(() => {
@@ -198,7 +177,7 @@ export default function ProjectsShowcase() {
                 >
                   3,240<span className="text-[#2563EB]">+</span>
                 </div>
-                <div className="eyebrow text-slate-400">Projects Done</div>
+                <div className="eyebrow text-slate-400">PROJECTS DONE</div>
               </div>
               <div>
                 <div
@@ -207,7 +186,7 @@ export default function ProjectsShowcase() {
                 >
                   6,847<span className="text-[#2563EB]">+</span>
                 </div>
-                <div className="eyebrow text-slate-400">Happy Customers</div>
+                <div className="eyebrow text-slate-400">HAPPY CUSTOMERS</div>
               </div>
             </div>
             <div className="mt-8 h-px bg-white/10" />

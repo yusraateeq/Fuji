@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import PageHero from "../components/PageHero";
+import PageHero from "@/app/components/PageHero";
 import ProductsContent from "./ProductsContent";
 import { PRODUCTS } from "@/app/data/content";
 

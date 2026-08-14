@@ -7,17 +7,17 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 
 gsap.registerPlugin(ScrollTrigger);
 
-const FEATURES = [
-  { num: "01", title: "SAFETY FIRST", desc: "Built to meet the highest international safety standards." },
-  { num: "02", title: "ENERGY EFFICIENCY", desc: "Smart technologies that reduce power consumption and operating costs." },
-  { num: "03", title: "RELIABILITY", desc: "Smooth, quiet, and dependable operation you can trust." },
-  { num: "04", title: "ADVANCED TECHNOLOGY", desc: "Integration of smart controls and innovative mobility solutions." },
-  { num: "05", title: "CUSTOM DESIGN", desc: "Tailored solutions to fit residential, commercial, and industrial projects." },
-  { num: "06", title: "AFTER-SALES SUPPORT", desc: "Dedicated maintenance and emergency response services." },
-];
-
 export default function TechnologyBlueprint() {
   const ref = useRef<HTMLElement>(null);
+
+  const FEATURES = [
+    { num: "01", title: "SAFETY FIRST", desc: "Built to meet the highest international safety standards." },
+    { num: "02", title: "ENERGY EFFICIENCY", desc: "Smart technologies that reduce power consumption and operating costs." },
+    { num: "03", title: "RELIABILITY", desc: "Smooth, quiet, and dependable operation you can trust." },
+    { num: "04", title: "ADVANCED TECHNOLOGY", desc: "Integration of smart controls and innovative mobility solutions." },
+    { num: "05", title: "CUSTOM DESIGN", desc: "Tailored solutions to fit residential, commercial, and industrial projects." },
+    { num: "06", title: "AFTER-SALES SUPPORT", desc: "Dedicated maintenance and emergency response services." },
+  ];
 
   useEffect(() => {
     const ctx = gsap.context(() => {

@@ -195,3 +195,99 @@ section, div {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* =============================================
+   GOOGLE TRANSLATE WIDGET
+============================================= */
+
+.ff-translate {
+  position: relative;
+  flex-shrink: 0;
+  line-height: 1;
+}
+
+/* Hide only the Google logo/icon and branding text */
+.goog-te-gadget .goog-te-gadget-icon,
+.goog-te-gadget .goog-te-gadget-brand,
+.goog-te-gadget .goog-te-gadget-text,
+.goog-te-gadget .goog-te-gadget-msg {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+  overflow: hidden !important;
+}
+
+/* Wrapper — reset Google defaults, hide "Select Language" label text */
+.goog-te-gadget {
+  font-family: var(--font-sans) !important;
+  font-size: 0 !important;
+  border: none !important;
+  background: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  line-height: 0 !important;
+  vertical-align: middle !important;
+}
+
+/* Simple wrapper — do NOT set font-size:0 here, it kills the dropdown */
+.goog-te-gadget-simple {
+  border: none !important;
+  background: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  vertical-align: middle !important;
+}
+
+.goog-te-gadget-simple .goog-te-combo-wrapper {
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+/* The actual <a> and <select> — must have explicit font-size to override parent */
+a.goog-te-combo,
+.goog-te-combo {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  background: transparent;
+  border: 1px solid #e2e8f0;
+  border-radius: 9999px;
+  padding: 6px 30px 6px 12px;
+  font-size: 11px !important;
+  font-family: var(--font-sans) !important;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #475569;
+  cursor: pointer;
+  outline: none;
+  transition: all 0.25s ease;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='10' fill='none' stroke='%2364748b' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 3.5l3 3 3-3'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  line-height: 1;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+a.goog-te-combo:hover,
+.goog-te-combo:hover {
+  border-color: #2563eb;
+  color: #2563eb;
+}
+
+a.goog-te-combo:focus,
+.goog-te-combo:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+/* Hide the Google Translate banner bar */
+.goog-te-banner-frame {
+  display: none !important;
+}
+
+body {
+  top: 0 !important;
+}

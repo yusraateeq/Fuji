@@ -12,59 +12,59 @@ export const COMPANY = {
   shortName: "FUJIFENIX",
   tagline: "Total Solution for Vertical Transportation",
   intro:
-    "From high-rise towers to shopping centers, villas to transit hubs, hospitals to dumb waiters — we have solutions for all your needs.",
+    "From high-rise towers to shopping centers, private villas to transit hubs, hospitals to dumbwaiters — we deliver end-to-end vertical transportation solutions tailored to every environment.",
   about1:
-    "Fuji Fenix Elevators is a leading provider of innovative elevator and escalator solutions, combining advanced technology with precision engineering to deliver world-class vertical transportation systems.",
+    "Fuji Fenix Elevator is a leading manufacturer and solution provider of advanced elevator and escalator systems. By integrating cutting-edge technology with precision engineering, we deliver world-class vertical mobility solutions that redefine safety, efficiency, and design.",
   about2:
-    "With fully equipped manufacturing facilities and modern testing systems, we ensure every product meets strict international safety and performance standards. Our expertise spans across residential, commercial, healthcare, and infrastructure projects.",
+    "Equipped with state-of-the-art manufacturing facilities and rigorous testing protocols, every product we deliver meets the highest international safety and performance standards. Our portfolio spans residential towers, commercial complexes, healthcare facilities, and large-scale infrastructure projects worldwide.",
 } as const;
 
 export const STATS = [
   { end: 6847, suffix: "+", label: "HAPPY CUSTOMERS" },
   { end: 100, suffix: "%", label: "CLIENT SATISFACTION" },
-  { end: 3240, suffix: "+", label: "PROJECTS DONE" },
+  { end: 3240, suffix: "+", label: "PROJECTS COMPLETED" },
 ] as const;
 
 export const SERVICES = [
   {
     num: "01",
     title: "Comprehensive Solutions",
-    desc: "Manufacturing, Sales & After sales support of elevators and escalators",
+    desc: "End-to-end manufacturing, installation, sales, and after-sales support for elevators and escalators across all project types.",
   },
   {
     num: "02",
     title: "Safety First",
-    desc: "Built to meet the highest international safety standards",
+    desc: "Engineered to exceed the most stringent international safety standards with multi-layered protection systems.",
   },
   {
     num: "03",
     title: "Energy Efficiency",
-    desc: "Smart technologies that reduce power consumption and operating costs",
+    desc: "Intelligent drive systems and regenerative technology that minimize power consumption and reduce operating costs.",
   },
   {
     num: "04",
     title: "Proven Expertise",
-    desc: "Trusted by developers, contractors, and property managers",
+    desc: "Trusted by developers, architects, contractors, and property managers across global markets.",
   },
   {
     num: "05",
     title: "Custom Design",
-    desc: "Tailored solutions to fit residential, commercial, and industrial projects",
+    desc: "Bespoke cabin interiors, finishes, and configurations tailored to complement any architectural vision.",
   },
   {
     num: "06",
-    title: "Reliability & Performance",
-    desc: "Smooth, quiet, and dependable operation you can trust",
+    title: "Reliability and Performance",
+    desc: "Smooth, quiet, and dependable operation built to perform consistently in demanding environments.",
   },
   {
     num: "07",
     title: "Advanced Technology",
-    desc: "Integration of smart controls and innovative mobility solutions",
+    desc: "Smart controls, IoT-enabled monitoring, and AI-driven traffic management for modern mobility.",
   },
   {
     num: "08",
-    title: "After Sales Support",
-    desc: "Dedicated maintenance and emergency response services",
+    title: "After-Sales Support",
+    desc: "Dedicated preventive maintenance programs and rapid emergency response services.",
   },
 ] as const;
 
@@ -281,7 +281,7 @@ export const SOLUTIONS: SolutionSegment[] = [
     title: "RESIDENTIAL",
     eyebrow: "VILLAS · APARTMENTS · LOW-RISE",
     description:
-      "From private villas to apartment buildings, Fuji Fenix delivers quiet, compact, and architecturally refined vertical transportation for everyday residential life.",
+      "From private villas to multi-story apartment buildings, Fuji Fenix delivers quiet, compact, and architecturally refined vertical transportation designed for everyday residential life.",
     points: ["Home Elevators", "Passenger Elevators", "Custom Cabin Interiors"],
     image: "/home-elevator.jpg",
   },
@@ -290,8 +290,8 @@ export const SOLUTIONS: SolutionSegment[] = [
     title: "COMMERCIAL",
     eyebrow: "TOWERS · OFFICES · RETAIL CENTERS",
     description:
-      "High-capacity passenger elevators, panoramic lifts, and escalators engineered for offices, malls, and commercial towers that move large volumes every day.",
-    points: ["Passenger Elevators", "High Speed Elevators", "Panoramic Elevators", "Escalators"],
+      "High-capacity passenger elevators, panoramic observation lifts, and escalators engineered for offices, shopping malls, and commercial towers that move thousands of people every day.",
+    points: ["Passenger Elevators", "High-Speed Elevators", "Panoramic Elevators", "Escalators"],
     image: "/hero-elevator.jpg",
   },
   {
@@ -299,8 +299,8 @@ export const SOLUTIONS: SolutionSegment[] = [
     title: "HEALTHCARE",
     eyebrow: "HOSPITALS · CLINICS · CARE FACILITIES",
     description:
-      "Specialized systems including hospital bed elevators, engineered to support patient circulation and the demanding operational rhythm of healthcare environments.",
-    points: ["Hospital Bed Elevators", "Passenger Elevators", "Reliability & Safety"],
+      "Specialized vertical transportation systems including hospital bed elevators, engineered to support patient circulation and the demanding operational requirements of healthcare environments.",
+    points: ["Hospital Bed Elevators", "Passenger Elevators", "Reliability and Safety"],
     image: "/about-lobby.jpg",
   },
   {
@@ -308,7 +308,7 @@ export const SOLUTIONS: SolutionSegment[] = [
     title: "INFRASTRUCTURE",
     eyebrow: "AIRPORTS · TRANSIT HUBS · PUBLIC BUILDINGS",
     description:
-      "Escalators and moving walks built for continuous high-traffic operation in airports, transit hubs, and large public spaces.",
+      "Heavy-duty escalators and moving walkways built for continuous high-traffic operation in airports, transit hubs, and large-scale public facilities.",
     points: ["Escalators", "Moving Walks", "Continuous High-Traffic Operation"],
     image: "/building-exterior.jpg",
   },
@@ -326,7 +326,7 @@ export interface Project {
 export const PROJECTS: Project[] = [
   {
     title: "HIGH-RISE TOWER",
-    location: "COMMERCIAL & RESIDENTIAL",
+    location: "COMMERCIAL AND RESIDENTIAL",
     type: "PASSENGER ELEVATORS",
     floors: "28 FLOORS",
     img: "/building-exterior.jpg",
@@ -335,7 +335,7 @@ export const PROJECTS: Project[] = [
   {
     title: "RETAIL COMPLEX",
     location: "COMMERCIAL RETAIL",
-    type: "ESCALATORS & WALKWAYS",
+    type: "ESCALATORS",
     floors: "6 FLOORS",
     img: "/escalator.jpg",
     size: "small",
@@ -362,39 +362,39 @@ export const ENGINEERING_PILLARS = [
   {
     num: "01",
     title: "SAFETY FIRST",
-    desc: "Multi-layered safety systems exceeding international standards.",
+    desc: "Multi-layered safety systems that exceed international standards, ensuring passenger protection at every level.",
   },
   {
     num: "02",
     title: "ENERGY EFFICIENCY",
-    desc: "Smart technologies that reduce power consumption and operating costs.",
+    desc: "Intelligent drive technology and regenerative systems that reduce power consumption and operating costs.",
   },
   {
     num: "03",
     title: "RELIABILITY",
-    desc: "Smooth, quiet, and dependable operation across every installation.",
+    desc: "Smooth, quiet, and dependable operation engineered to perform consistently across every installation.",
   },
   {
     num: "04",
     title: "ADVANCED TECHNOLOGY",
-    desc: "Smart controls, IoT monitoring, and remote diagnostics.",
+    desc: "Smart controls, IoT-enabled monitoring, and remote diagnostics for intelligent vertical mobility.",
   },
   {
     num: "05",
     title: "CUSTOM DESIGN",
-    desc: "Bespoke cabin finishes tailored to any architectural vision.",
+    desc: "Bespoke cabin finishes, materials, and configurations tailored to complement any architectural vision.",
   },
   {
     num: "06",
     title: "AFTER-SALES SUPPORT",
-    desc: "Dedicated maintenance and emergency response services.",
+    desc: "Comprehensive maintenance programs and rapid emergency response to ensure uninterrupted operation.",
   },
 ] as const;
 
 export const CAPABILITIES_STRIP = [
-  { num: "01", title: "CUSTOM DESIGN SOLUTIONS", desc: "Tailored solutions to fit every project" },
-  { num: "02", title: "CUTTING EDGE TECHNOLOGY", desc: "Integration of smart controls and innovation" },
-  { num: "03", title: "ENERGY EFFICIENT SYSTEMS", desc: "Smart technologies that reduce operating costs" },
+  { num: "01", title: "CUSTOM DESIGN SOLUTIONS", desc: "Tailored solutions to complement every architectural project" },
+  { num: "02", title: "CUTTING-EDGE TECHNOLOGY", desc: "Integration of smart controls and innovative mobility systems" },
+  { num: "03", title: "ENERGY-EFFICIENT SYSTEMS", desc: "Intelligent technology that reduces operating costs and consumption" },
 ] as const;
 
 export const NAV_LINKS = [

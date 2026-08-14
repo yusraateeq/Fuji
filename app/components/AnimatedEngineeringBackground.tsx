@@ -23,13 +23,14 @@ type Variant =
   | "default";
 
 function getVariant(pathname: string): Variant {
-  if (pathname === "/") return "home";
-  if (pathname === "/about") return "about";
-  if (pathname.startsWith("/products")) return "products";
-  if (pathname === "/services") return "services";
-  if (pathname.startsWith("/solutions")) return "solutions";
-  if (pathname.startsWith("/projects")) return "projects";
-  if (pathname === "/contact") return "contact";
+  const path = pathname.replace(/\/$/, "") || "/";
+  if (path === "/") return "home";
+  if (path === "/about") return "about";
+  if (path.startsWith("/products")) return "products";
+  if (path === "/services") return "services";
+  if (path.startsWith("/solutions")) return "solutions";
+  if (path.startsWith("/projects")) return "projects";
+  if (path === "/contact") return "contact";
   return "default";
 }
 

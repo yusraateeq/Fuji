@@ -126,7 +126,7 @@ export default function Hero() {
               {[
                 { val: "6,847+", label: "HAPPY CUSTOMERS" },
                 { val: "3,240+", label: "PROJECTS DONE" },
-                { val: "100%", label: "SATISFACTION" },
+                { val: "100%", label: "CLIENT SATISFACTION" },
               ].map((s, i) => (
                 <div key={i} className="flex items-center">
                   {i > 0 && <div className="w-px h-12 bg-white/20 mx-6 md:mx-8" />}

@@ -8,47 +8,15 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 
 gsap.registerPlugin(ScrollTrigger);
 
-const PRODUCTS = [
-  {
-    num: "01",
-    slug: "passenger-elevators",
-    title: "FUJI PASSENGER\nELEVATOR SERIES",
-    desc: "Our flagship passenger elevator series delivers smooth, whisper-quiet performance for commercial towers and high-rises across 2 to 30+ floors. Available in a full range of cabin finishes, control systems, and door configurations.",
-    specs: ["2–30+ Floors", "MRL Technology", "Smart Controls", "Custom Finishes"],
-    img: "/hero-elevator.jpg",
-    imgAlt: "Fuji passenger elevator interior",
-  },
-  {
-    num: "02",
-    slug: "home-elevators",
-    title: "HOME ELEVATOR\nSERIES",
-    desc: "Quiet, compact, and meticulously designed for the modern luxury home. The Fuji Home Elevator Series integrates seamlessly into any architectural style — from contemporary villas to traditional residences.",
-    specs: ["2–6 Floors", "Compact Design", "Silent Operation", "Custom Interiors"],
-    img: "/home-elevator.jpg",
-    imgAlt: "Home elevator in villa",
-  },
-  {
-    num: "03",
-    slug: "high-speed-elevators",
-    title: "HIGH-SPEED\nELEVATOR SERIES",
-    desc: "Engineered for skyscrapers and landmark towers — our high-speed systems travel at up to 6m/s with advanced vibration control, precision floor-leveling, and AI-driven traffic management.",
-    specs: ["Up to 6m/s", "Vibration Control", "AI Traffic Mgmt", "Safety First"],
-    img: "/building-exterior.jpg",
-    imgAlt: "High-rise tower with high-speed elevator",
-  },
-  {
-    num: "04",
-    slug: "panoramic-elevators",
-    title: "PANORAMIC\nELEVATOR SERIES",
-    desc: "Transform vertical movement into an architectural highlight. Our panoramic glass elevators create dramatic visual statements in hotel lobbies, shopping malls, and commercial landmarks.",
-    specs: ["Full Glass Cabin", "Curved Track", "LED Lighting", "Custom Shapes"],
-    img: "/panoramic.jpg",
-    imgAlt: "Panoramic glass elevator",
-  },
-];
-
 export default function ProductShowcase() {
   const ref = useRef<HTMLElement>(null);
+
+  const PRODUCTS = [
+    { num: "01", slug: "passenger-elevators", title: "FUJI PASSENGER\nELEVATOR SERIES", desc: "Our flagship passenger elevator series delivers smooth, whisper-quiet performance for commercial towers and high-rises across 2 to 30+ floors.", specs: ["2–30+ Floors", "MRL Technology", "Smart Controls", "Custom Finishes"], img: "/hero-elevator.jpg", imgAlt: "Fuji Passenger Elevator" },
+    { num: "02", slug: "home-elevators", title: "HOME ELEVATOR\nSERIES", desc: "Quiet, compact, and meticulously designed for the modern luxury home.", specs: ["2–6 Floors", "Compact Design", "Silent Operation", "Custom Interiors"], img: "/home-elevator.jpg", imgAlt: "Fuji Home Elevator" },
+    { num: "03", slug: "high-speed-elevators", title: "HIGH-SPEED\nELEVATOR SERIES", desc: "Engineered for skyscrapers and landmark towers — our high-speed systems travel at up to 6m/s.", specs: ["Up to 6m/s", "Vibration Control", "AI Traffic Mgmt", "Safety First"], img: "/building-exterior.jpg", imgAlt: "Fuji High-Speed Elevator" },
+    { num: "04", slug: "panoramic-elevators", title: "PANORAMIC\nELEVATOR SERIES", desc: "Transform vertical movement into an architectural highlight.", specs: ["Full Glass Cabin", "Curved Track", "LED Lighting", "Custom Shapes"], img: "/panoramic.jpg", imgAlt: "Fuji Panoramic Elevator" },
+  ];
 
   useEffect(() => {
     const ctx = gsap.context(() => {

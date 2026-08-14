@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { PRODUCTS, getProduct } from "@/app/data/content";
-import PageHero from "../../components/PageHero";
+import PageHero from "@/app/components/PageHero";
 import ProductDetailContent from "./ProductDetailContent";
 
 type Props = {
@@ -31,7 +31,7 @@ export default async function ProductDetailPage({ params }: Props) {
     <>
       <PageHero
         eyebrow={product.category}
-        title={product.name.toUpperCase()}
+        title={[product.name.toUpperCase()]}
         highlight={product.name.toUpperCase()}
         description={product.description}
         image={product.image ?? "/building-exterior.jpg"}

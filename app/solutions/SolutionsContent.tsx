@@ -26,6 +26,19 @@ export default function SolutionsContent() {
           scrollTrigger: { trigger: ".sol-text", start: "top 80%" },
         }
       );
+
+      gsap.fromTo(
+        ".sol-tag",
+        { opacity: 0, y: 16 },
+        {
+          opacity: 1,
+          y: 0,
+          duration: 0.5,
+          stagger: 0.06,
+          ease: "power2.out",
+          scrollTrigger: { trigger: ".sol-tags", start: "top 85%" },
+        }
+      );
     }, ref);
 
     return () => ctx.revert();
@@ -40,12 +53,12 @@ export default function SolutionsContent() {
             eyebrow="INDUSTRY SOLUTIONS"
             title="ENGINEERED FOR"
             highlight="EVERY BUILDING TYPE"
-            description="Fuji Fenix vertical transportation systems are tailored to the specific demands of each sector."
+            description="Fuji Fenix vertical transportation systems are precision-engineered to meet the specific demands of each industry sector."
           />
         </div>
       </section>
 
-      {/* Segments — alternate rows */}
+      {/* Segments */}
       <section ref={ref} className="bg-white">
         {SOLUTIONS.map((seg, i) => (
           <div key={seg.slug} className="border-t border-slate-100">
@@ -56,44 +69,46 @@ export default function SolutionsContent() {
                 <div className="lg:w-[52%]">
                   <ImageReveal
                     src={seg.image}
-                    alt={seg.title}
+                    alt={`Fuji Fenix ${seg.title.toLowerCase()} vertical transportation solutions`}
                     className="w-full min-h-[420px]"
                     sizes="52vw"
                     parallax
                   />
                 </div>
                 <div className={`lg:w-[48%] ${i % 2 !== 0 ? "lg:pr-8" : ""}`}>
-                  <div className="flex items-center gap-3 mb-6">
-                    <span className="eyebrow text-[#2563EB]">{seg.eyebrow}</span>
+                  <div className="sol-text">
+                    <div className="flex items-center gap-3 mb-6">
+                      <span className="eyebrow text-[#2563EB]">{seg.eyebrow}</span>
+                    </div>
+                    <h2
+                      className="display text-[#0f172a] mb-6"
+                      style={{ fontSize: "clamp(36px, 5vw, 68px)" }}
+                    >
+                      {seg.title}
+                    </h2>
+                    <p className="body-text text-slate-500 max-w-lg mb-8" style={{ fontSize: "15px" }}>
+                      {seg.description}
+                    </p>
+                    <div className="sol-tags flex flex-wrap gap-3 mb-10">
+                      {seg.points.map((point) => (
+                        <span
+                          key={point}
+                          className="sol-tag inline-flex items-center gap-2 bg-[#f1f5f9] text-[#0f172a] px-4 py-2"
+                          style={{ fontSize: "12px", letterSpacing: "0.06em" }}
+                        >
+                          <span className="w-1 h-1 bg-[#2563EB] rounded-full" />
+                          {point}
+                        </span>
+                      ))}
+                    </div>
+                    <Link
+                      href="/contact"
+                      className="group inline-flex items-center gap-3 eyebrow text-[#2563EB] hover:gap-5 transition-all duration-300"
+                    >
+                      DISCUSS YOUR PROJECT
+                      <span className="group-hover:translate-x-1 transition-transform">→</span>
+                    </Link>
                   </div>
-                  <h2
-                    className="display text-[#0f172a] mb-6"
-                    style={{ fontSize: "clamp(36px, 5vw, 68px)" }}
-                  >
-                    {seg.title}
-                  </h2>
-                  <p className="body-text text-slate-500 max-w-lg mb-8" style={{ fontSize: "15px" }}>
-                    {seg.description}
-                  </p>
-                  <div className="flex flex-wrap gap-3 mb-10">
-                    {seg.points.map((p) => (
-                      <span
-                        key={p}
-                        className="inline-flex items-center gap-2 bg-[#f1f5f9] text-[#0f172a] px-4 py-2"
-                        style={{ fontSize: "12px", letterSpacing: "0.06em" }}
-                      >
-                        <span className="w-1 h-1 bg-[#2563EB] rounded-full" />
-                        {p}
-                      </span>
-                    ))}
-                  </div>
-                  <Link
-                    href="/contact"
-                    className="group inline-flex items-center gap-3 eyebrow text-[#2563EB] hover:gap-5 transition-all duration-300"
-                  >
-                    DISCUSS YOUR PROJECT
-                    <span className="group-hover:translate-x-1 transition-transform">→</span>
-                  </Link>
                 </div>
               </div>
             </div>

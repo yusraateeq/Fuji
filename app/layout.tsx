@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Outfit, Inter } from "next/font/google";
+import Script from "next/script";
 import "./globals.css";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
@@ -67,6 +68,21 @@ export default function RootLayout({
       className={`${outfit.variable} ${inter.variable} h-full antialiased scroll-smooth`}
       data-scroll-behavior="smooth"
     >
+      <head>
+        {/* Override removeChild BEFORE React mounts to catch Google Translate DOM mutations */}
+        <Script id="google-translate-patch" strategy="beforeInteractive">{`
+          (function() {
+            var orig = Node.prototype.removeChild;
+            Node.prototype.removeChild = function(child) {
+              try {
+                return orig.call(this, child);
+              } catch(e) {
+                return child;
+              }
+            };
+          })();
+        `}</Script>
+      </head>
       <body className="min-h-full flex flex-col font-sans bg-white text-[#0F172A] selection:bg-blue-600 selection:text-white overflow-x-hidden">
         <PageLoader />
         <AnimatedEngineeringBackground />

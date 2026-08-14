@@ -8,14 +8,14 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 
 gsap.registerPlugin(ScrollTrigger);
 
-const STATS = [
-  { end: 6847, suffix: "+", label: "HAPPY CUSTOMERS" },
-  { end: 100, suffix: "%", label: "CLIENT SATISFACTION" },
-  { end: 3240, suffix: "+", label: "PROJECTS DONE" },
-];
-
 export default function AboutSection() {
   const ref = useRef<HTMLElement>(null);
+
+  const STATS = [
+    { end: 6847, suffix: "+", label: "HAPPY CUSTOMERS" },
+    { end: 100, suffix: "%", label: "CLIENT SATISFACTION" },
+    { end: 3240, suffix: "+", label: "PROJECTS DONE" },
+  ];
 
   useEffect(() => {
     const ctx = gsap.context(() => {

@@ -16,6 +16,7 @@ interface PageHeroProps {
   breadcrumb: string;
   breadcrumbHref?: string;
   dark?: boolean;
+  titleBlue?: boolean;
 }
 
 export default function PageHero({
@@ -29,6 +30,7 @@ export default function PageHero({
   breadcrumb,
   breadcrumbHref,
   dark = false,
+  titleBlue = false,
 }: PageHeroProps) {
   const ref = useRef<HTMLElement>(null);
   const lines = title ?? titleLines ?? [];
@@ -67,7 +69,7 @@ export default function PageHero({
               <span className="eyebrow text-[#2563EB]">{eyebrow}</span>
             </div>
             <h1
-              className="display text-[#0f172a]"
+              className={`display ${titleBlue ? "text-[#2563EB]" : "text-[#0f172a]"}`}
               style={{ fontSize: "clamp(52px, 8vw, 110px)" }}
             >
               {lines.map((line, i) => (

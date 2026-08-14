@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
-import PageHero from "../components/PageHero";
+import PageHero from "@/app/components/PageHero";
 import ProjectsContent from "./ProjectsContent";
 
 export const metadata: Metadata = {
   title: "Projects",
   description:
-    "A selection of Fuji Fenix vertical transportation projects — high-rise towers, retail complexes, executive towers, and luxury residences.",
+    "Explore a selection of Fuji Fenix vertical transportation installations — high-rise towers, retail complexes, executive offices, and luxury residences delivered worldwide.",
 };
 
 export default function ProjectsPage() {
@@ -13,11 +13,11 @@ export default function ProjectsPage() {
     <>
       <PageHero
         eyebrow="OUR PROJECTS"
-        title={["FEATURED", "PROJECTS"]}
-        highlight="PROJECTS"
+        title={["FEATURED PROJECTS"]}
         description="A selection of vertical transportation installations across residential, commercial, healthcare, and infrastructure projects."
         image="/building-exterior.jpg"
         breadcrumb="PROJECTS"
+        titleBlue
       />
       <ProjectsContent />
     </>

@@ -41,7 +41,7 @@ function EngineeringApproach() {
           <div className="lg:w-[46%]">
             <ImageReveal
               src="/about-lobby.jpg"
-              alt="Fuji Fenix premium elevator lobby"
+              alt="Fuji Fenix premium elevator lobby showcasing modern design"
               className="w-full h-full min-h-[480px]"
               sizes="46vw"
             />
@@ -50,25 +50,23 @@ function EngineeringApproach() {
             <SectionHeading
               eyebrow="ENGINEERING APPROACH"
               title="THE FUJI FENIX\nTECHNOLOGY ADVANTAGE"
-              description="Six engineering pillars that define every Fuji Fenix vertical transportation system."
+              description="Six core engineering pillars that define every Fuji Fenix vertical transportation system."
             />
             <div className="eng-list grid grid-cols-1 sm:grid-cols-2 gap-0">
-              {ENGINEERING_PILLARS.map((f, i) => (
+              {ENGINEERING_PILLARS.map((pillar, i) => (
                 <div
-                  key={f.num}
+                  key={pillar.num}
                   className={`eng-item flex gap-5 py-7 pr-6 ${
                     i % 2 === 0 ? "sm:border-r sm:border-slate-100 sm:pr-8" : ""
-                  } ${i < ENGINEERING_PILLARS.length - 2 ? "border-b border-slate-100" : ""} ${
-                    i >= ENGINEERING_PILLARS.length - 2 ? "" : ""
-                  }`}
+                  } ${i < ENGINEERING_PILLARS.length - 2 ? "border-b border-slate-100" : ""}`}
                 >
-                  <div className="eyebrow text-[#2563EB] flex-shrink-0 pt-1">{f.num}</div>
+                  <div className="eyebrow text-[#2563EB] flex-shrink-0 pt-1">{pillar.num}</div>
                   <div>
                     <div className="subheading text-[#0f172a] mb-2" style={{ fontSize: "15px", letterSpacing: "0.04em" }}>
-                      {f.title}
+                      {pillar.title}
                     </div>
                     <p className="text-slate-500" style={{ fontSize: "14px", lineHeight: "1.6" }}>
-                      {f.desc}
+                      {pillar.desc}
                     </p>
                   </div>
                 </div>
@@ -113,8 +111,8 @@ function Capabilities() {
           <div className="lg:w-[38%] mb-14 lg:mb-0">
             <SectionHeading
               eyebrow="COMPANY STRENGTHS"
-              title="WHY DEVELOPERS\n& ARCHITECTS\nTRUST FUJI FENIX"
-              description="Eight core capabilities that define Fuji Fenix Elevator."
+              title="WHY DEVELOPERS\nAND ARCHITECTS\nTRUST FUJI FENIX"
+              description="Eight core capabilities that define the Fuji Fenix standard of excellence."
             />
             <Link
               href="/services"
@@ -125,20 +123,20 @@ function Capabilities() {
             </Link>
           </div>
           <div className="lg:w-[62%]">
-            {SERVICES.map((s) => (
-              <div key={s.num}>
+            {SERVICES.map((service) => (
+              <div key={service.num}>
                 <div className="h-px bg-slate-200" />
                 <div className="cap-list-item flex gap-8 py-8 md:py-10">
-                  <div className="eyebrow text-[#2563EB] flex-shrink-0 pt-1 w-8">{s.num}</div>
+                  <div className="eyebrow text-[#2563EB] flex-shrink-0 pt-1 w-8">{service.num}</div>
                   <div>
                     <h3
                       className="heading text-[#0f172a] mb-3"
                       style={{ fontSize: "clamp(18px, 2.4vw, 28px)" }}
                     >
-                      {s.title}
+                      {service.title}
                     </h3>
                     <p className="body-text text-slate-500 max-w-lg" style={{ fontSize: "15px" }}>
-                      {s.desc}
+                      {service.desc}
                     </p>
                   </div>
                 </div>
@@ -177,7 +175,7 @@ export default function AboutContent() {
             <div className="lg:w-[46%]">
               <ImageReveal
                 src="/building-exterior.jpg"
-                alt="Fuji Fenix architectural project"
+                alt="Fuji Fenix architectural elevator installation project"
                 className="w-full min-h-[420px]"
                 sizes="46vw"
                 parallax
@@ -187,7 +185,7 @@ export default function AboutContent() {
         </div>
       </section>
 
-      {/* Total solution band — deep navy */}
+      {/* Total solution band */}
       <section className="relative overflow-hidden bg-[#071324]">
         <div className="absolute top-0 left-0 right-0 h-0.5 bg-[#2563EB]" />
         <div className="px-8 md:px-16 lg:px-24 py-24 md:py-32">

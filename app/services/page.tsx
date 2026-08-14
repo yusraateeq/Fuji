@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import PageHero from "../components/PageHero";
+import PageHero from "@/app/components/PageHero";
 import ServicesContent from "./ServicesContent";
 
 export const metadata: Metadata = {
